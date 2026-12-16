@@ -1,0 +1,1 @@
+# ozik-studio-rules
